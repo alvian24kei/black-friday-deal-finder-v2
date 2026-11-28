@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Beacon v2 — 52 real Black Friday deals, checked today</title>
+<meta name="description" content="52 real Black Friday and Cyber Monday deals, checked on Sat 28 Nov 2026. Search, filter, sort by discount, compare the same product across stores, and save deals.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Black Friday &amp; Cyber Monday · 28 Nov 2026</p>
+    <h1>Deal Beacon <span class="v2">v2</span></h1>
+    <p class="tagline">52 real deals, found and checked by hand today — every price read in a roundup that names the store, every discount worked out from the two prices, and an honest verdict on whether each one is really a deal.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+</header>
+
+<div class="toolbar">
+  <div class="toolbar-inner">
+    <input type="search" id="q" placeholder="Search deals — try “AirPods”, “OLED”, “Lego”…">
+    <select id="store" aria-label="Store">
+      <option value="">All stores</option>
+    </select>
+    <select id="minoff" aria-label="Minimum discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="best">Best deals first</option>
+      <option value="discount">Biggest % off</option>
+      <option value="savings">Biggest saving ($)</option>
+      <option value="price-asc">Price: low to high</option>
+      <option value="price-desc">Price: high to low</option>
+    </select>
+    <button class="toggle" id="savedOnly" aria-pressed="false">♥ Saved only</button>
+    <div class="chips" id="cats"></div>
+    <span class="count" id="count"></span>
+  </div>
+</div>
+
+<main id="view"></main>
+
+<footer class="footer">
+  <p>Every deal was checked on Sat 28 Nov 2026. Prices and availability change — the store link on each deal is the place to confirm before you buy. Sources are listed in SOURCES.md in the repository. No tracking, no network requests: the whole finder runs from files on your device, and saved deals live only in your browser.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
